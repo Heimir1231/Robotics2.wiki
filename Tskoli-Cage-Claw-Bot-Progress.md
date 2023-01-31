@@ -5,7 +5,7 @@
 ***
 ![bot cage progress](https://github.com/Heimir1231/Robotics2/blob/main/387843BC-5548-4128-9A8D-548CA11224CE.jpeg)
 ## Kóði
-`c++
+```c++
 #include "vex.h"
 
 using namespace vex;
@@ -36,4 +36,4 @@ int main() {
   vexcodeInit();
   task cage_task(cageLift);
 }
-`
+```
