@@ -1,8 +1,8 @@
 # Tækniskólinn Tower Takeover 2023
 ***
-## Design
-This is a modified design for a vex clawbot, where the claw is replaced by a cage that can carry multiple blocks, made for a competition held in class for a robotics course at the Tech collage of Iceland.
-### Rough Sketch
+## Hönnun
+Þetta er hönnun á vex v5 clawbot, en í stað fyrir kló á enda armsins er búr sem getur haldið utanum marga kassa í einu, fyrir róbota keppni haldin í tækniskólanum.
+### Firsta Teikning
 ![bot rough sketch](https://github.com/Heimir1231/Robotics2/blob/main/Schematics/roughsketch.png)
-### Cage Sketch
+### Teikning Búrs
 ![bot cage sketch](https://github.com/Heimir1231/Robotics2/blob/main/Schematics/Karfa.png)
