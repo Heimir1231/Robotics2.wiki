@@ -1,7 +1,7 @@
 ## Kóði
-* Halda körfu stabil með gyro
+* Halda körfu stöðugri með gyro
 * Láta arm ekki fara yfir ákveðin mörk
 ## Samsettning
-* Finna leið til að tengja körfu mótoranna
+* Endur gera körfu svo hún sé léttari fyrir mótoranna að halda stöðugri.
 * Bæta við og tengja mynavél
 * Snyrta snúrur
